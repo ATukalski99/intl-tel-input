@@ -45,7 +45,7 @@
     "flag-icons": "^7.2.3",
     "google-closure-compiler": "^20240317.0.0",
     "google-closure-library": "^20230802.0.0",
-    "grunt": "^1.6.1",
+    "grunt": "^1.6.2",
     "grunt-bump": "^0.8.0",
     "grunt-cli": "^1.2.0",
     "grunt-contrib-connect": "^5.0.0",
