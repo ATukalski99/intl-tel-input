@@ -9,7 +9,7 @@ module.exports = function(grunt) {
     const done = this.async();
 
     // customise this number to change the size of the flags (NOTE: flags are 4x3 ratio)
-    const TARGET_HEIGHT = 12;
+    const TARGET_HEIGHT = 15;
 
     const TARGET_WIDTH = (TARGET_HEIGHT / 3) * 4;
     const FLAG_MARGIN = 0;
